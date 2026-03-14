@@ -90,4 +90,4 @@ This will take all your customized entries, backgrounds, and missions, and compi
 
 If you want to keep tweaking your theme (like changing a level or trying a new background), just edit `config.json` again and run `make generate`. You can run `make generate` as many times as you need!
 
-Once generation is complete, simply follow the **[Installation Instructions TODO UNC]()** on the main README to copy the folder to your boot directory.
+Once generation is complete, simply follow the **[Installation Instructions](https://github.com/PedroMMarinho/fortgrub-theme?tab=readme-ov-file#manually)** on the main README to copy the folder to your boot directory.
